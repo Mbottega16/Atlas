@@ -1,0 +1,33 @@
+{"note":"Real questions and the sites that count as a right answer. 'tune' was used while writing synonyms; 'held' was not, so it is the honest score.",
+"tune":[
+["who owns a domain",["osint.sh/reversewhois","securitytrails.com"]],
+["whois",["osint.sh/reversewhois","securitytrails.com"]],
+["reverse image search",["tineye.com","trace.moe"]],
+["picture origin",["tineye.com"]],
+["find old version of a website",["web.archive.org","archive.org"]],
+["delete background from photo",["cutout.pro","photoroom.com","magicstudio.com"]],
+["read text aloud",["speechify.com","murf.ai","elevenlabs.io"]],
+["draw sprites",["aseprite.org","piskelapp.com","libresprite.org"]],
+["sfx",["freesound.org","sfxr.me","bfxr.net","chiptone"]],
+["cv builder",["rxresu.me","Resume-Builder"]],
+["throwaway email",["10minutemail.com","mailinator.com","temp-mail.org","maildrop.cc"]],
+["flowchart maker",["diagrams.net","mermaid.live","excalidraw.com"]],
+["colour scheme",["coolors.co","color.adobe.com","khroma.co","happyhues.co","realtimecolors.com"]],
+["transcribe a meeting",["otter.ai","tldv.io","descript.com"]]
+],
+"held":[
+["was my password leaked",["haveibeenpwned.com"]],
+["embeddings database",["qdrant.tech","weaviate.io","pgvector","lancedb.com"]],
+["check essay for copying",["paperrater.com","turnitin.com"]],
+["edit a pdf",["pdfcandy.com","ilovepdf.com","smallpdf.com","adobe.com/express"]],
+["cheap plane tickets",["skyscanner.com","tripadvisor"]],
+["track a flight",["flightstats.com"]],
+["find accounts by username",["usersearch.org","idcrawl.com","osrframework","namechk.com","maigret","snoop"]],
+["password manager",["bitwarden.com","1password.com","lastpass.com"]],
+["host a static site free",["pages.github.com","netlify.com","render.com"]],
+["proofread my writing",["grammarly.com","prowritingaid.com","paperrater.com","quillbot.com"]],
+["palete generator",["coolors.co","khroma.co","color.adobe.com"]],
+["ip address location",["shadowcrypt.net","ip-api.com","ipinfo.io"]],
+["background music for a game",["lmms.io","beatoven","opengameart.org"]],
+["invoice clients",["getharvest.com"]]
+]}
