@@ -17,6 +17,12 @@ at the top, then overwrite the handoff. One entry per session, 5–10 lines:
 
 This repo is public, so private planning notes stay in the owner's vault, not here.
 
+## 2026-11-30 — Have I Been Pwned gets a full checked profile
+*Mac · Claude*
+- **Changed:** entry for haveibeenpwned.com: fuller description and use case, a `passwords` tag, and a profile (cost, price note, access, best for, limits, check date). `board.html` rebuilt.
+- **Why:** the owner approved the upgrade; the old entry was two short sentences.
+- **Verified:** one record changed out of 1,715; a no-change export beforehand left the seed untouched. Backend 56 passed, frontend 20 passed, build passed. Facts read from the site's own pages; no email address or password was searched.
+
 ## 2026-11-30 — GoatCounter counting on
 *VM · Muse (Rin)*
 - **Changed:** `goatcounter` set to `atlas` in `frontend/scripts/site-config.mjs`; the rebuilt board carries the counting image for atlas.goatcounter.com (CSP allows that origin) and the privacy page now states what counting sends instead of "Atlas does not count visitors."

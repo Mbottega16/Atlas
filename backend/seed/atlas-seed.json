@@ -6259,15 +6259,23 @@
   "link": "https://haveibeenpwned.com",
   "title": "Have I Been Pwned",
   "category": "security & privacy",
-  "description": "Checks whether an email/password has appeared in a data breach.",
-  "use_case": "Audit personal/business email exposure periodically.",
+  "description": "Made by Troy Hunt. Search an email address to see which known data breaches it appears in and what kinds of data leaked, across more than 1,000 breached sites and 17 billion addresses. It can email you about new breaches. Its separate Pwned Passwords check hashes your password on your device and sends only the first 5 characters of the hash.",
+  "use_case": "Check which breaches your email has appeared in, then change those passwords",
   "tags": [
    "osint",
+   "passwords",
    "privacy",
    "security"
   ],
   "source": "capture",
-  "added": "2026-08-26"
+  "added": "2026-08-26",
+  "cost": "freemium",
+  "price_note": "Free: searching an email in the browser, email alerts, Pwned Passwords, and monitoring a domain with up to 10 breached addresses. Paid plans for larger domains and the email search API start at $4.39 a month, paid annually (read 2026-11-30).",
+  "access": "no sign-up",
+  "best_for": "Anyone who wants to know which breaches their email has turned up in, so they know which passwords to change first.",
+  "limits": "It only knows breaches that have been found and added, so a clean result does not prove you are safe. Breaches it marks as sensitive do not show in a public search. It does not show you a leaked password.",
+  "last_verified": "2026-11-30",
+  "verification": "Read the home, About, FAQs, Passwords, pricing and privacy pages on haveibeenpwned.com. No email address or password was searched."
  },
  {
   "link": "https://virustotal.com",
