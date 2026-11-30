@@ -14,6 +14,7 @@
   --hover: #252d3a;
   --selected: rgba(134, 172, 255, 0.14);
   --star: #f2c14e;
+  --alert: #ff9a8f;
   --icon-bg: #e9edf2;
   --icon-pad: 1px;
   --shadow: none;
@@ -37,6 +38,7 @@
     --hover: #e8eef9;
     --selected: rgba(43, 99, 217, 0.1);
     --star: #b7790a;
+    --alert: #b3261e;
     --icon-bg: transparent;
     --icon-pad: 0;
     --shadow: 0 1px 2px rgba(20, 30, 45, 0.06);
@@ -108,6 +110,8 @@ a, button, input { touch-action: manipulation; }
 }
 .btn:hover { background: var(--hover); }
 .btn[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+.submit-btn, .submit-btn:hover { background: var(--accent); border-color: var(--accent); color: var(--bg); font-weight: 600; }
+.submit-btn:hover { filter: brightness(1.08); }
 
 /* Layout: sidebar + board */
 .layout { display: flex; align-items: flex-start; }
@@ -219,6 +223,11 @@ body.side-closed .side { display: none; }
 .link-row img, .link-row .globe { width: 16px; height: 16px; flex: none; border-radius: 3px; }
 .link-row img { background: var(--icon-bg); padding: var(--icon-pad); object-fit: contain; }
 .link-row .globe { color: var(--muted); }
+.link-row .badge {
+  flex: none; padding: 1px 6px; border: 1px solid var(--line); border-radius: 4px;
+  color: var(--muted); font-size: 11px; font-weight: 600; white-space: nowrap;
+}
+.link-row .badge.warn { border-color: var(--alert); color: var(--alert); }
 .row-btn {
   flex: none; display: inline-flex; align-items: center; justify-content: center;
   width: 28px; height: 28px; padding: 0; border: 0; border-radius: 6px;
@@ -238,10 +247,23 @@ body.side-closed .side { display: none; }
   pointer-events: none;
 }
 .preview-popup .p-title { font-weight: 700; color: var(--accent); margin-bottom: 4px; overflow-wrap: anywhere; }
+.preview-popup .p-alert { margin-bottom: 6px; color: var(--alert); font-weight: 600; overflow-wrap: anywhere; }
 .preview-popup .p-desc { margin-bottom: 6px; overflow-wrap: anywhere; }
 .preview-popup .p-use { margin-bottom: 6px; color: var(--muted); }
 .preview-popup .p-tags { display: flex; flex-wrap: wrap; gap: 4px; }
 .preview-popup .p-tag { padding: 1px 6px; border-radius: 4px; background: var(--surface-2); color: var(--muted); font-size: 11px; }
+
+/* Footer under the board, and the privacy page. */
+.foot { margin: 28px 2px 0; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13.5px; }
+.foot p { margin: 0 0 8px; }
+.foot-links { display: flex; flex-wrap: wrap; gap: 4px 18px; }
+/* Links inside a sentence stay inline; only stand-alone links get a taller tap area. */
+.foot a, .doc .back { display: inline-block; padding: 4px 0; }
+.doc { max-width: 640px; margin: 0 auto; padding: 20px 16px 48px; font-size: 16px; line-height: 1.6; overflow-wrap: anywhere; }
+.doc h1 { margin: 12px 0 0; font-size: 26px; }
+.doc h2 { margin: 24px 0 6px; font-size: 17px; }
+.doc p { margin: 0 0 10px; }
+.doc .muted { color: var(--muted); font-size: 14px; }
 
 /* Phones and touch screens: the sidebar slides in, and everything tappable is at least 44px. */
 @media (hover: none) { .fav { opacity: 1; } }
@@ -254,10 +276,12 @@ body.side-closed .side { display: none; }
   .link-row a { min-height: 44px; padding: 8px; }
   .panel-toggle { min-height: 44px; }
   .panel-head .clear { height: 44px; }
+  .foot a, .doc .back { padding: 12px 0; }
 }
 @media (max-width: 899px) {
   .top { padding: 8px 12px; }
   .controls { flex-basis: 100%; order: 3; }
+  .submit-btn { margin-left: auto; }
   .search { flex: 1 1 auto; }
   .search input { font-size: 16px; }
   .top .home-btn { display: none; }

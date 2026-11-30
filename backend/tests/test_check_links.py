@@ -19,6 +19,8 @@ class _Site(BaseHTTPRequestHandler):
         "/temp": (302, "/new"),
         "/new": (200, None),
         "/gone": (404, None),
+        "/loop": (307, "/loop"),
+        "/teapot": (418, None),
     }
 
     def do_GET(self):  # noqa: N802 — http.server's method name
@@ -58,6 +60,12 @@ def test_temporary_redirect_is_not_repointed(base_url):
 def test_plain_page_and_dead_page(base_url):
     assert check_links.classify(f"{base_url}/new", timeout=5) == ("ok", "", "")
     assert check_links.classify(f"{base_url}/gone", timeout=5) == ("dead", "HTTP 404", "")
+
+
+def test_redirect_loop_and_bot_block_are_not_dead(base_url):
+    # A real browser opens these; the checker must not badge them "may be dead".
+    assert check_links.classify(f"{base_url}/loop", timeout=5)[0] == "unreachable"
+    assert check_links.classify(f"{base_url}/teapot", timeout=5)[0] == "ok"
 
 
 def test_repoint_swaps_link_and_skips_duplicates():

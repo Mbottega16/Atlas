@@ -5,7 +5,9 @@ import { test } from "node:test";
 import {
   RECENT_LIMIT,
   addRecent,
+  countUrl,
   label,
+  shouldCount,
   matches,
   panelsFor,
   parseView,
@@ -25,6 +27,30 @@ const GROUPS = [
   { title: "Build & Code", panels: [panel("developer tools"), panel("game dev"), panel("file & web utilities")] },
   { title: "Make (Art & Sound)", panels: [panel("audio & video")] },
 ];
+
+test("visits count only on the public site, from a person's browser, with a code set", () => {
+  assert.equal(shouldCount("abc", "atlas.example.com", "atlas.example.com", false), true);
+  assert.equal(shouldCount("", "atlas.example.com", "atlas.example.com", false), false);
+  assert.equal(shouldCount("abc", "localhost", "atlas.example.com", false), false);
+  assert.equal(shouldCount("abc", "atlas.example.com", "atlas.example.com", true), false);
+});
+
+test("countUrl sends the page, the campaign tags and nothing empty", () => {
+  const url = new URL(
+    countUrl("abc", { path: "/", title: "Atlas", referrer: "", query: "?utm_campaign=bio", screen: "390,844,3", rnd: "x1" }),
+  );
+  assert.equal(url.origin + url.pathname, "https://abc.goatcounter.com/count");
+  assert.deepEqual(Object.fromEntries(url.searchParams), {
+    p: "/",
+    t: "Atlas",
+    q: "?utm_campaign=bio",
+    s: "390,844,3",
+    rnd: "x1",
+  });
+  const event = new URL(countUrl("abc", { path: "submit-app-click", event: true, rnd: "x2" }));
+  assert.equal(event.searchParams.get("e"), "true");
+  assert.equal(countUrl("", { path: "/", rnd: "x3" }), "");
+});
 
 test("slug and label", () => {
   assert.equal(slug("Build & Code"), "build-code");

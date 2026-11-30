@@ -1098,10 +1098,10 @@
   "fails": 0
  },
  "https://cagematch.net": {
-  "status": "dead",
-  "detail": "HTTP 307",
-  "checked": "2026-11-23",
-  "fails": 6
+  "status": "unreachable",
+  "detail": "HTTP 307 (redirect not followed)",
+  "checked": "2026-11-30",
+  "fails": 0
  },
  "https://cal.com": {
   "status": "ok",
@@ -2468,7 +2468,7 @@
  "https://driveandlisten.herokuapp.com": {
   "status": "dead",
   "detail": "HTTP 404",
-  "checked": "2026-11-23",
+  "checked": "2026-11-30",
   "fails": 6
  },
  "https://dropbox.com": {
@@ -6528,10 +6528,10 @@
   "fails": 0
  },
  "https://outlook.live.com/people": {
-  "status": "dead",
-  "detail": "HTTP 417",
-  "checked": "2026-11-23",
-  "fails": 3
+  "status": "ok",
+  "detail": "HTTP 417 (anti-bot, treated as ok)",
+  "checked": "2026-11-30",
+  "fails": 0
  },
  "https://overleaf.com": {
   "status": "ok",
@@ -9180,10 +9180,10 @@
   "fails": 0
  },
  "https://traintimes.org.uk/map/tube": {
-  "status": "dead",
-  "detail": "HTTP 418",
-  "checked": "2026-11-23",
-  "fails": 3
+  "status": "ok",
+  "detail": "",
+  "checked": "2026-11-30",
+  "fails": 0
  },
  "https://transform.tools": {
   "status": "ok",
@@ -9828,10 +9828,10 @@
   "fails": 0
  },
  "https://waybacktweets.streamlit.app": {
-  "status": "dead",
-  "detail": "HTTP 303",
-  "checked": "2026-11-23",
-  "fails": 3
+  "status": "ok",
+  "detail": "",
+  "checked": "2026-11-30",
+  "fails": 0
  },
  "https://wayup.com": {
   "status": "ok",
@@ -9924,10 +9924,10 @@
   "fails": 0
  },
  "https://whatsmyname.app": {
-  "status": "dead",
-  "detail": "HTTP 464",
-  "checked": "2026-11-23",
-  "fails": 3
+  "status": "ok",
+  "detail": "HTTP 464 (anti-bot, treated as ok)",
+  "checked": "2026-11-30",
+  "fails": 0
  },
  "https://wheelofnames.com": {
   "status": "ok",
@@ -10280,7 +10280,7 @@
  "https://zoomscape.ai": {
   "status": "dead",
   "detail": "HTTP 404",
-  "checked": "2026-11-23",
+  "checked": "2026-11-30",
   "fails": 5
  },
  "https://zorexeye.com": {

@@ -24,6 +24,7 @@ Options:
 """
 import concurrent.futures
 import datetime
+import http.cookiejar
 import json
 import pathlib
 import ssl
@@ -36,10 +37,11 @@ from urllib.parse import urlsplit
 import certifi
 
 UA = "Mozilla/5.0 (compatible; AtlasLinkCheck/1.0)"
-_ANTIBOT = {401, 403, 405, 429, 999}  # a response, but a bot-block — not "dead"
+_ANTIBOT = {401, 403, 405, 418, 429, 999}  # a response, but a bot-block — not "dead"
 # Hosts that bot-wall every automated check, whatever status they return.
 # Only add one after checking the link by hand in a real browser.
-_ANTIBOT_HOSTS = {"amazon.com"}
+# whatsmyname.app (464) and live.com (417, sign-in page): checked 2026-11-30.
+_ANTIBOT_HOSTS = {"amazon.com", "whatsmyname.app", "live.com"}
 # Default Windows Python has no CA bundle wired into `ssl`, so every site
 # needing chain validation was falsely flagged "unreachable"
 # (CERTIFICATE_VERIFY_FAILED) — use certifi's bundle explicitly. Ported from
@@ -83,7 +85,12 @@ def classify(link: str, timeout: int) -> tuple[str, str, str]:
     last_exc_name = ""
     for attempt in range(_RETRIES):
         hops = _Hops()
-        opener = urllib.request.build_opener(hops, urllib.request.HTTPSHandler(context=_SSL_CONTEXT))
+        # Cookies: some sites redirect in a loop until the visitor keeps one.
+        opener = urllib.request.build_opener(
+            hops,
+            urllib.request.HTTPSHandler(context=_SSL_CONTEXT),
+            urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()),
+        )
         try:
             with opener.open(req, timeout=timeout) as resp:
                 final = resp.geturl()
@@ -96,6 +103,8 @@ def classify(link: str, timeout: int) -> tuple[str, str, str]:
         except urllib.error.HTTPError as e:
             if e.code in _ANTIBOT or _domain(link) in _ANTIBOT_HOSTS:
                 return "ok", f"HTTP {e.code} (anti-bot, treated as ok)", ""
+            if 300 <= e.code < 400:  # a loop or odd redirect, not proof of death
+                return "unreachable", f"HTTP {e.code} (redirect not followed)", ""
             if e.code >= 500:
                 return "unreachable", f"HTTP {e.code}", ""
             return "dead", f"HTTP {e.code}", ""

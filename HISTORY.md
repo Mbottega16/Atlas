@@ -19,6 +19,13 @@ This repo is public, so private planning notes stay in the owner's vault, not he
 
 ---
 
+## 2026-11-30 — public launch fixes (on a branch, not yet live)
+*PC · Claude · branch `launch/public-ready-2026-11-30`*
+- **Changed:** the board has a "Submit your app" button, a footer, a privacy page, a share preview image, the small tab icons (not the 215 KB `logo.png`), `robots.txt`, a week of icon caching, "May be dead" and "Warning" badges, and optional GoatCounter counting. The link checker keeps cookies and no longer calls a redirect loop or a known bot block "dead".
+- **Why:** the site is about to be a public bio link. Five of seven "dead" links opened in a real browser or only blocked bots.
+- **Verified:** 56 backend and 20 frontend tests; build; hidden-browser pass at 390/1366/1920 px and WebKit (no sideways scroll, no outside requests; WebKit's only errors are its screenshot stylesheet message); counting requests checked with a throwaway code and all traffic intercepted. First load is about 156 KB gzip, down from about 372 KB. NOT checked: a real phone, Instagram's in-app browser, the live host.
+- **Left open:** owner's yes to merge; the GoatCounter code; keep or remove the 2 dead links.
+
 ## 2026-11-08 — delete library view entirely; export Qwen reference catalogs & search tool
 
 *Mac · Antigravity*

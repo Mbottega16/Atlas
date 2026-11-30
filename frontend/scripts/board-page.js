@@ -20,6 +20,7 @@ const azBtn = $("az");
 const toggleAllBtn = $("toggle-all");
 const popup = $("preview-popup");
 const popTitle = $("pop-title");
+const popAlert = $("pop-alert");
 const popDesc = $("pop-desc");
 const popUse = $("pop-use");
 const popTags = $("pop-tags");
@@ -128,6 +129,12 @@ function row(l, area) {
   t.className = "t";
   t.textContent = l.title;
   a.append(t);
+  if (l.warning || l.dead) {
+    const badge = document.createElement("span");
+    badge.className = l.warning ? "badge warn" : "badge";
+    badge.textContent = l.warning ? "Warning" : "May be dead";
+    a.append(badge);
+  }
   li.append(a);
 
   const fav = document.createElement("button");
@@ -139,7 +146,7 @@ function row(l, area) {
   fav.append(starIcon());
   li.append(fav);
 
-  if (l.desc || l.useCase || l.tags.length) {
+  if (l.desc || l.useCase || l.tags.length || l.warning || l.dead) {
     const info = document.createElement("button");
     info.type = "button";
     info.className = "row-btn info";
@@ -384,6 +391,13 @@ window.addEventListener("storage", (e) => {
 });
 
 // ---- the "about" card next to each link ----
+const dayFormat = new Intl.DateTimeFormat(undefined, { dateStyle: "medium", timeZone: "UTC" });
+function alertText(l) {
+  const parts = [];
+  if (l.warning) parts.push("Warning: " + l.warning);
+  if (l.dead) parts.push("May be dead: the link check has failed at least twice. Last check: " + dayFormat.format(new Date(l.dead)) + ".");
+  return parts.join(" ");
+}
 let popFor = null;
 let pinned = false;
 let popTimer = 0;
@@ -395,6 +409,8 @@ function showPopup(btn, pin) {
   if (!l) return;
   if (popFor && popFor !== btn) popFor.removeAttribute("aria-describedby");
   popTitle.textContent = l.title;
+  popAlert.textContent = alertText(l);
+  popAlert.hidden = !popAlert.textContent;
   popDesc.textContent = l.desc;
   popDesc.hidden = !l.desc;
   popUse.textContent = l.useCase;
@@ -695,7 +711,23 @@ const setTopHeight = () => document.documentElement.style.setProperty("--top-h",
 if (window.ResizeObserver) new ResizeObserver(setTopHeight).observe(header);
 setTopHeight();
 
+// ---- visitor counting: one image request to GoatCounter; no outside code, no cookies ----
+function count(path, event) {
+  if (!shouldCount(COUNTING.code, location.hostname, COUNTING.host, navigator.webdriver)) return;
+  new Image().src = countUrl(COUNTING.code, {
+    path,
+    event,
+    title: event ? "" : "Atlas",
+    referrer: document.referrer,
+    query: location.search,
+    screen: [screen.width, screen.height, window.devicePixelRatio || 1].join(","),
+    rnd: Math.random().toString(36).slice(2),
+  });
+}
+for (const a of document.querySelectorAll(".submit-link")) a.addEventListener("click", () => count("submit-app-click", true));
+
 // ---- start ----
+count(location.pathname, false);
 if ("scrollRestoration" in history) history.scrollRestoration = "manual";
 if (load(SIDE_KEY) === "closed") document.body.classList.add("side-closed");
 buildSide();

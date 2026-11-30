@@ -152,6 +152,20 @@ export function addRecent(list, link, at) {
   return [{ link, at }, ...list.filter((x) => x.link !== link)].slice(0, RECENT_LIMIT);
 }
 
+/** Visits count only on the public site: never a local build, a preview or an automated browser. */
+export function shouldCount(code, host, publicHost, automated) {
+  return Boolean(code) && host === publicHost && !automated;
+}
+
+/** The GoatCounter image address that records one visit or click. "" when counting is off. */
+export function countUrl(code, hit) {
+  if (!code) return "";
+  const params = new URLSearchParams();
+  const fields = { p: hit.path || "/", t: hit.title, r: hit.referrer, q: hit.query, s: hit.screen, e: hit.event ? "true" : "", rnd: hit.rnd };
+  for (const [key, value] of Object.entries(fields)) if (value) params.set(key, value);
+  return "https://" + code + ".goatcounter.com/count?" + params.toString();
+}
+
 /** Search words: lower case, split on spaces. */
 export function searchTerms(raw) {
   return String(raw || "")

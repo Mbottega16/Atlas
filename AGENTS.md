@@ -90,6 +90,12 @@ This file describes how Atlas works **now**. The repo (`Mbottega16/Atlas`; the o
   essentials first, 40 per panel before "Show all". Search uses `searchCore`. "Library view"
   opens the Find / Browse / Collections / Tool watch / Capture tabs (`?tab=find`), and their nav
   has a Dashboard link back. A new topic tag needs a line in `OSINT_TOPICS` to get a panel.
+- **The public board (`frontend/scripts/build-atlas-board.mjs`)** writes `dist/index.html` and
+  `dist/privacy.html`. `scripts/site-config.mjs` holds the public address, the submit-form,
+  Instagram and report links, and the GoatCounter site code. An empty code means no visitor
+  counting, and the privacy page says so. Counting is one image request (no outside script, no
+  cookies), and only on the public host. A row shows "May be dead" after two failed link checks
+  and "Warning" when its entry has a `warning`. `#q=<words>` links straight to a search.
 - **Favorites and "visited" live in each browser's `localStorage`**, keyed by
   link. They are not part of the library.
 - **Search is `frontend/src/lib/searchCore.js`** — plain JS so the vault's
@@ -194,8 +200,11 @@ To keep search and file reads fast, **never scan or read inside**:
 
 *Overwrite this at the end of every session; move the previous handoff into `HISTORY.md` first.*
 
-- **Last Worked On (2026-11-08):** deleted Library view entirely from Atlas board and build pipeline; created Qwen references exporter (`export_qwen_references.py`) generating offline Markdown/JSON catalogs (`catalog.md`, `by-category/`) and local CLI search tool (`search_atlas.py`).
-- **Current State (2026-11-08):** 1,717 library entries; standalone board is the sole front page (`dist/index.html`); 55 backend tests pass; 13 frontend tests pass; frontend build succeeds; Qwen has full offline catalog at `projects/mosaic/qwen/references/atlas/`.
+- **Last Worked On (2026-11-30):** public launch fixes on branch `launch/public-ready-2026-11-30`: submit button, footer, privacy page, share preview, small tab icons, `robots.txt`, icon caching, dead-link and warning badges, optional GoatCounter counting, and fewer false "dead" results in the link checker.
+- **Current State (2026-11-30):** the branch is **not merged, so the live site is unchanged**. 56 backend tests and 20 frontend tests pass; the build passes; the built site was checked at 390, 1366 and 1920 px wide and in WebKit. 2 links are flagged dead (driveandlisten.herokuapp.com, zoomscape.ai).
 - **Next Up:**
-  1. Profile the 43 `essential` entries from their own pages, then decide on a cost filter.
-  2. Owner: test launchers on PC (`start-atlas.bat`) when at the computer.
+  1. Owner: say yes to merge into `main` (a push publishes).
+  2. Set `goatcounter` in `frontend/scripts/site-config.mjs` once the owner has a site code, and recheck the privacy page.
+  3. Owner: keep or remove the 2 dead links.
+  4. Profile the 43 `essential` entries; some titles appear twice (for example v0 and Adobe Express).
+  5. Owner: test launchers on PC (`start-atlas.bat`).

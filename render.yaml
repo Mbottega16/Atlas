@@ -24,6 +24,10 @@ services:
         source: /*
         destination: /index.html
     headers:
+      # Site icons rarely change. A week of caching saves bandwidth (Render counts it).
+      - path: /icons/*
+        name: Cache-Control
+        value: public, max-age=604800
       - path: /atlas.json
         name: Cache-Control
         value: no-cache
