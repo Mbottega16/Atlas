@@ -2465,12 +2465,6 @@
   "checked": "2026-11-23",
   "fails": 0
  },
- "https://driveandlisten.herokuapp.com": {
-  "status": "dead",
-  "detail": "HTTP 404",
-  "checked": "2026-11-30",
-  "fails": 6
- },
  "https://dropbox.com": {
   "status": "ok",
   "detail": "",
@@ -10276,12 +10270,6 @@
   "detail": "",
   "checked": "2026-11-23",
   "fails": 0
- },
- "https://zoomscape.ai": {
-  "status": "dead",
-  "detail": "HTTP 404",
-  "checked": "2026-11-30",
-  "fails": 5
  },
  "https://zorexeye.com": {
   "status": "ok",

@@ -1718,18 +1718,6 @@
   "added": "2026-08-26"
  },
  {
-  "link": "https://zoomscape.ai",
-  "title": "Zoomscape",
-  "category": "ai tools",
-  "description": "AI-generated backgrounds for Zoom meetings.",
-  "use_case": "Generate AI backgrounds for video calls",
-  "tags": [
-   "ai"
-  ],
-  "source": "capture",
-  "added": "2026-08-26"
- },
- {
   "link": "https://atlasobscura.com",
   "title": "Atlas Obscura",
   "category": "entertainment & social",
@@ -16394,19 +16382,6 @@
   "tags": [
    "nostalgia",
    "video"
-  ],
-  "source": "capture",
-  "added": "2026-10-15"
- },
- {
-  "link": "https://driveandlisten.herokuapp.com",
-  "title": "Drive & Listen",
-  "category": "everyday life",
-  "description": "Virtually drives through cities worldwide while streaming that city's local radio.",
-  "use_case": "Virtually drive through a city while listening to its local radio",
-  "tags": [
-   "ambience",
-   "travel"
   ],
   "source": "capture",
   "added": "2026-10-15"
