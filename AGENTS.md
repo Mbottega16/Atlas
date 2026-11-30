@@ -200,10 +200,9 @@ To keep search and file reads fast, **never scan or read inside**:
 
 *Overwrite this at the end of every session; move the previous handoff into `HISTORY.md` first.*
 
-- **Last Worked On (2026-11-30):** public launch fixes (submit button, footer, privacy page, share preview, small tab icons, `robots.txt`, icon caching, dead-link and warning badges, optional GoatCounter counting, fewer false "dead" results). On the owner's word, merged into `main` to publish, and removed the 2 dead links (driveandlisten.herokuapp.com, zoomscape.ai).
-- **Current State (2026-11-30):** 1,715 library entries, none flagged dead. 56 backend tests and 20 frontend tests pass; the build passes; the built site was checked at 390, 1366 and 1920 px wide and in WebKit. Visitor counting is off (no GoatCounter code yet).
+- **Last Worked On (2026-11-30):** GoatCounter visitor counting turned on: site code `atlas` set in `frontend/scripts/site-config.mjs`, and the privacy page now states what counting sends. Earlier today: public launch fixes merged into `main` to publish, and the 2 dead links removed (driveandlisten.herokuapp.com, zoomscape.ai).
+- **Current State (2026-11-30):** 1,715 library entries, none flagged dead. 20 frontend tests pass and the build passes (backend untouched by the counting change; its 56 tests last passed this morning). Visitor counting is on: GoatCounter, site code `atlas` (dashboard atlas.goatcounter.com).
 - **Next Up:**
-  1. Set `goatcounter` in `frontend/scripts/site-config.mjs` once the owner has a site code, and recheck the privacy page.
-  2. Owner: check the site on a phone, inside Instagram's browser.
-  3. Profile the 43 `essential` entries; some titles appear twice (for example v0 and Adobe Express).
-  4. Owner: test launchers on PC (`start-atlas.bat`).
+  1. Owner: check the site on a phone, inside Instagram's browser.
+  2. Profile the 43 `essential` entries; some titles appear twice (for example v0 and Adobe Express).
+  3. Owner: test launchers on PC (`start-atlas.bat`).

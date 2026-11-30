@@ -17,8 +17,14 @@ at the top, then overwrite the handoff. One entry per session, 5–10 lines:
 
 This repo is public, so private planning notes stay in the owner's vault, not here.
 
----
+## 2026-11-30 — GoatCounter counting on
+*VM · Muse (Rin)*
+- **Changed:** `goatcounter` set to `atlas` in `frontend/scripts/site-config.mjs`; the rebuilt board carries the counting image for atlas.goatcounter.com (CSP allows that origin) and the privacy page now states what counting sends instead of "Atlas does not count visitors."
+- **Why:** the owner supplied the site code (`atlas`) and authorized turning counting on.
+- **Verified:** 20 frontend tests pass; the production build passes; the built `index.html` and `privacy.html` were checked for the counter origin and the counting wording. Backend untouched and its tests not re-run in this clone (no venv here).
+- **Left open:** confirming a visit lands on the GoatCounter dashboard after the deploy.
 
+---
 ## 2026-11-30 — dead links removed; launch fixes merged into main
 *PC · Claude*
 - **Changed:** removed Drive & Listen (driveandlisten.herokuapp.com) and Zoomscape (zoomscape.ai). The library has 1,715 entries.

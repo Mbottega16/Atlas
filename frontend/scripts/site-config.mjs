@@ -7,5 +7,5 @@ export const SITE = {
   reportUrl: "https://github.com/Mbottega16/Atlas/issues/new/choose",
   // GoatCounter site code: "abc" for abc.goatcounter.com. Empty means no visitor counting,
   // and the privacy page says so.
-  goatcounter: "",
+  goatcounter: "atlas",
 };
