@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 
 import { Entry, searchEntries } from "../api/client";
+import Icon from "./Icon";
 
 export default function FavoritesPanel({
   open,
@@ -26,9 +27,9 @@ export default function FavoritesPanel({
   return (
     <div className={`favorites-panel${open ? " open" : ""}`}>
       <div className="favorites-panel-header">
-        <h2>★ Favorites</h2>
+        <h2><Icon name="starFilled" /> Favorites</h2>
         <button onClick={onClose} aria-label="Close favorites panel">
-          ✕
+          <Icon name="close" />
         </button>
       </div>
       <p className="favorites-note">

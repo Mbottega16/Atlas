@@ -7,6 +7,7 @@ import { Entry, allEntries, markVisited, searchEntries } from "../api/client";
 import { Panel, PanelFilter, buildPanels } from "../dashboardPanels";
 import { faviconUrl } from "../lib/display";
 import "../dashboard.css";
+import Icon from "../components/Icon";
 
 const ROW_LIMIT = 40; // rows a long panel shows before "Show all"
 const MIN_COL = 280;
@@ -257,7 +258,7 @@ export default function DashboardPage({ onOpenLibrary, onBrowse }: Props) {
                           </button>
                         )}
                         <button type="button" role="menuitem" onClick={() => copyLinks(p)}>
-                          {copied === p.id ? "Copied ✓" : "Copy this panel's links"}
+                          {copied === p.id ? <>Copied <Icon name="check" /></> : "Copy this panel's links"}
                         </button>
                         <button type="button" role="menuitem" onClick={() => onBrowse(p.filter)}>
                           Open in Library view

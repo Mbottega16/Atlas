@@ -14,6 +14,7 @@ import EntryCard from "../components/EntryCard";
 import { EMPTY_FILTERS, Filters } from "../components/FilterBar";
 import { ACCESS_LABEL, COST_LABEL, faviconUrl, formatDay } from "../lib/display";
 import { ESSENTIAL_TAG } from "../lib/searchCore";
+import Icon from "../components/Icon";
 
 interface Props {
   /** The open stack or comparison; "" shows the list of all of them. */
@@ -210,7 +211,7 @@ function ComparisonView({
                 <a href={link} target="_blank" rel="noreferrer" onClick={() => open(link)}>
                   {entry.title}
                 </a>
-                {entry.tags.includes(ESSENTIAL_TAG) && <span className="compare-essential">★ first choice</span>}
+                {entry.tags.includes(ESSENTIAL_TAG) && <span className="compare-essential"><Icon name="starFilled" /> first choice</span>}
               </h3>
               <p className="compare-role">{role}</p>
               <div className="compare-row">

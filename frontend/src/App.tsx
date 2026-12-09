@@ -9,6 +9,7 @@ import CapturePage from "./pages/CapturePage";
 import CollectionsPage from "./pages/CollectionsPage";
 import GuidePage from "./pages/GuidePage";
 import WatchPage from "./pages/WatchPage";
+import Icon from "./components/Icon";
 
 type Tab = "dashboard" | "find" | "browse" | "collections" | "watch" | "capture";
 
@@ -150,7 +151,7 @@ export default function App() {
     <div className="app-shell atlas-shell">
       <header className="app-header">
         <a className="brand-lockup" href="./" aria-label="Atlas home: the board">
-          <span className="brand-mark" aria-hidden="true">✳</span>
+          <span className="brand-mark" aria-hidden="true"><Icon name="asterisk" /></span>
           <span className="brand-name">atlas<span className="brand-period">.</span><small>THE PERSONAL WEB INDEX</small></span>
         </a>
         <div className="header-note"><span className="status-dot" /> Curated places worth coming back to</div>
@@ -161,7 +162,7 @@ export default function App() {
           <h1>The internet is vast.<br /><em>Your next good find isn't.</em></h1>
           <p className="tagline">A hand-curated map of useful sites, creative tools, and ideas — gathered in one place, ready when you need them.</p>
         </div>
-        <div className="hero-art" aria-hidden="true"><span className="atlas-sun">✳</span><span className="atlas-ring ring-a"/><span className="atlas-ring ring-b"/><span className="atlas-spark spark-a">✦</span><span className="atlas-spark spark-b">✦</span></div>
+        <div className="hero-art" aria-hidden="true"><span className="atlas-sun"><Icon name="asterisk" /></span><span className="atlas-ring ring-a"/><span className="atlas-ring ring-b"/><span className="atlas-spark spark-a"><Icon name="spark" /></span><span className="atlas-spark spark-b"><Icon name="spark" /></span></div>
       </section>
       <nav className="app-nav">
         <a href="./" style={{ opacity: 0.5 }}>Dashboard</a>
@@ -179,7 +180,7 @@ export default function App() {
           style={{ marginLeft: "auto", opacity: rolling ? 0.5 : 1 }}
           title="Open a random entry from the whole library"
         >
-          🎲 Surprise me
+          <Icon name="dice" /> Surprise me
         </a>
         <a
           href="#"
@@ -189,7 +190,7 @@ export default function App() {
           }}
           style={{ opacity: favoritesOpen ? 1 : 0.5 }}
         >
-          ★ Favorites
+          <Icon name="starFilled" /> Favorites
         </a>
         {authRequired && (
           <a

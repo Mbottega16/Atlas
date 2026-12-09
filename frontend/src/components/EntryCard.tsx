@@ -13,6 +13,7 @@ import {
   updateEntry,
 } from "../api/client";
 import { ACCESS_LABEL, COST_LABEL, faviconUrl, formatDay } from "../lib/display";
+import Icon from "./Icon";
 
 /** Cost, access and the check date — the short form of a profile. */
 export function ProfileChips({ entry }: { entry: Entry }) {
@@ -26,7 +27,7 @@ export function ProfileChips({ entry }: { entry: Entry }) {
       )}
       {entry.access && <span className="profile-chip">{ACCESS_LABEL[entry.access] ?? entry.access}</span>}
       <span className="profile-checked" title={entry.verification ?? undefined}>
-        ✓ Checked {formatDay(entry.last_verified)}
+        <Icon name="check" /> Checked {formatDay(entry.last_verified)}
       </span>
     </div>
   );
@@ -116,7 +117,7 @@ export default function EntryCard({
         title={favorite ? "Remove from favorites" : "Add to favorites"}
         aria-pressed={favorite}
       >
-        {favorite ? "★" : "☆"}
+        <Icon name={favorite ? "starFilled" : "star"} />
       </button>
       <div className="entry-card-logo">
         {favicon ? (
@@ -128,7 +129,7 @@ export default function EntryCard({
       <div className="entry-card-body">
         {visited && (
           <span className="visited-badge" title="You've opened this before">
-            ✓ visited
+            <Icon name="check" /> visited
           </span>
         )}
         {entry.flag && (
@@ -138,12 +139,12 @@ export default function EntryCard({
               entry.flag.detail ? `, ${entry.flag.detail}` : ""
             })`}
           >
-            ⚠ may be dead
+            <Icon name="warning" /> may be dead
           </span>
         )}
         {entry.warning && (
           <span className="flag-badge warning-badge" title={entry.warning}>
-            ⚠ trust warning
+            <Icon name="warning" /> trust warning
           </span>
         )}
         <h3>
