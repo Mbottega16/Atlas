@@ -641,7 +641,13 @@
    "palettes"
   ],
   "source": "capture",
-  "added": "2026-08-26"
+  "added": "2026-08-26",
+  "cost": "freemium",
+  "price_note": "Free, with ads shown on the page. Pro is $3/month in the subscribe popup; the pricing table itself did not load, so no yearly price is recorded. No school or non-profit discounts.",
+  "best_for": "Generating a colour palette in seconds, then locking the swatches you like.",
+  "limits": "Free saves up to 10 palettes, 1 project and 1 collection, and up to 5 colours per palette.",
+  "last_verified": "2026-12-09",
+  "verification": "Read coolors.co/pricing; only the Free limits and the $3/mo popup came through, not the Pro table."
  },
  {
   "link": "https://deepl.com/en/translator",
@@ -9394,7 +9400,14 @@
    "serverless"
   ],
   "source": "capture",
-  "added": "2026-08-27"
+  "added": "2026-08-27",
+  "cost": "freemium",
+  "price_note": "Hobby is $0/month with usage caps; Pro is $20/month with $20 of included usage, then pay as you go. Prices exclude VAT and other taxes.",
+  "access": "free account",
+  "best_for": "Putting a React, Next or Vite frontend on the web with preview builds, without running a server.",
+  "limits": "Hobby has fixed caps (100 GB data transfer, 1M CDN requests, 1M function invocations a month, 10 GB deployment storage) and cannot buy extra usage. A first deploy can be made without an account but expires unless claimed.",
+  "last_verified": "2026-12-09",
+  "verification": "Read vercel.com/pricing: plan cards, included usage and the notes under them."
  },
  {
   "link": "https://netlify.com",
@@ -9508,7 +9521,13 @@
    "postgres"
   ],
   "source": "capture",
-  "added": "2026-08-27"
+  "added": "2026-08-27",
+  "cost": "freemium",
+  "price_note": "Free is $0/month; Pro starts at $25/month, with compute billed per project and $10/month of compute credit included. The page says pricing may change.",
+  "best_for": "Getting a hosted Postgres database with auth and APIs for an app in minutes.",
+  "limits": "Free allows 2 active projects, 500 MB of database per project, 1 GB of file storage and 5 GB of egress, and pauses a project after 1 week of inactivity. Paid projects are not paused.",
+  "last_verified": "2026-12-09",
+  "verification": "Read supabase.com/pricing: Free and Pro plan columns and the notes under them."
  },
  {
   "link": "https://neon.com",
@@ -9569,7 +9588,14 @@
    "uptime"
   ],
   "source": "capture",
-  "added": "2026-08-27"
+  "added": "2026-08-27",
+  "cost": "freemium",
+  "price_note": "Free covers 50 monitors at 5-minute checks and says it is good for personal and commercial projects; no credit card. Paid starts at Solo, shown as $12 or $13 a month (annual or monthly toggle).",
+  "access": "free account",
+  "best_for": "Getting an email or webhook alert as soon as a deployed site goes down.",
+  "limits": "Free has no login seats and only 5 integrations, and its monthly email reports last only the first 3 months. Solo adds 60-second checks.",
+  "last_verified": "2026-12-09",
+  "verification": "Read uptimerobot.com/pricing: Free and Solo columns. The page does not say which price is monthly and which is annual."
  },
  {
   "link": "https://betterstack.com/uptime",
@@ -9600,7 +9626,14 @@
    "observability"
   ],
   "source": "capture",
-  "added": "2026-08-27"
+  "added": "2026-08-27",
+  "cost": "freemium",
+  "price_note": "Developer is free for one user; Team is $29/month ($26/month billed annually). Usage past the included volume is billed pay as you go.",
+  "access": "free account",
+  "best_for": "Seeing the real errors users hit in production, with stack traces and release context.",
+  "limits": "Free plan: 5,000 errors a month, one user and a 30-day lookback; no API or third-party integrations. Some extras (for example the Seer debugger) are not in the free plan.",
+  "last_verified": "2026-12-09",
+  "verification": "Read sentry.io/pricing: plan table and the notes under it."
  },
  {
   "link": "https://instatus.com",
@@ -9678,7 +9711,14 @@
    "essential"
   ],
   "source": "capture",
-  "added": "2026-08-27"
+  "added": "2026-08-27",
+  "cost": "freemium",
+  "price_note": "Personal is $0 for one user. Pro is $9 per user/month billed annually ($11 billed monthly); Team plans start at $15 per user/month.",
+  "access": "free account",
+  "best_for": "Making an app run the same way on your machine and on the host.",
+  "limits": "Personal allows 100 Docker Hub pulls an hour (pulls pause until the hour resets) and 1 private Hub repo. The pricing page does not state who needs a paid plan for Docker Desktop at work; read the subscription terms first.",
+  "last_verified": "2026-12-09",
+  "verification": "Read docker.com/pricing: plan cards and comparison table."
  },
  {
   "link": "https://github.com/features/actions",
@@ -10463,7 +10503,14 @@
    "waitlist"
   ],
   "source": "capture",
-  "added": "2026-08-27"
+  "added": "2026-08-27",
+  "cost": "freemium",
+  "price_note": "Unlimited forms and submissions are free under fair-usage guidelines. Pro is $24/month and Business is $74/month.",
+  "access": "no sign-up",
+  "best_for": "Putting up a waitlist, survey or order form fast, without paying.",
+  "limits": "Free has no custom domain, custom CSS or workspaces and folders, and the file-upload block is capped at 10 MB per file. Data retention and email verification are Business-only. The fair-usage rules are linked, not spelled out.",
+  "last_verified": "2026-12-09",
+  "verification": "Read tally.so/pricing: plan list and feature notes. The page says you can start right away with no signup."
  },
  {
   "link": "https://buttondown.com",
