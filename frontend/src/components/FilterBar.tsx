@@ -3,6 +3,7 @@ import { KeyboardEvent, useMemo, useState } from "react";
 import type { TagCount } from "../api/client";
 import type { CategoryGroup } from "../categoryGroups";
 import { matchTags, stepIndex } from "../lib/tagMatch";
+import Icon from "./Icon";
 
 export interface Filters {
   q: string;
@@ -92,7 +93,7 @@ export default function FilterBar({
               aria-label={`Remove the ${filters.tag} tag filter`}
               onClick={() => onChange({ ...filters, tag: "" })}
             >
-              ✕
+              <Icon name="close" />
             </button>
           </span>
         ) : (
@@ -110,7 +111,7 @@ export default function FilterBar({
             checked={filters.tag === ESSENTIAL_TAG}
             onChange={(e) => onChange({ ...filters, tag: e.target.checked ? ESSENTIAL_TAG : "" })}
           />
-          ★ Essentials only
+          <Icon name="starFilled" /> Essentials only
         </label>
       </div>
 

@@ -6,6 +6,7 @@ import EntryCard from "../components/EntryCard";
 import FilterBar, { EMPTY_FILTERS, Filters } from "../components/FilterBar";
 import { formatDay } from "../lib/display";
 import { downloadText, toBookmarkHtml, toJson } from "../lib/exportCore";
+import Icon from "../components/Icon";
 
 type ViewMode = "grid" | "list" | "large";
 const VIEW_STORAGE_KEY = "atlas.viewMode";
@@ -288,7 +289,7 @@ export default function BrowsePage({
                   title="List view"
                   aria-pressed={view === "list"}
                 >
-                  ☰
+                  <Icon name="menu" />
                 </button>
                 <button
                   className={view === "grid" ? "active" : ""}
@@ -296,7 +297,7 @@ export default function BrowsePage({
                   title="Grid view"
                   aria-pressed={view === "grid"}
                 >
-                  ▦
+                  <Icon name="grid" />
                 </button>
                 <button
                   className={view === "large" ? "active" : ""}
@@ -304,7 +305,7 @@ export default function BrowsePage({
                   title="Large panels"
                   aria-pressed={view === "large"}
                 >
-                  ▢
+                  <Icon name="large" />
                 </button>
               </div>
             </div>

@@ -10,7 +10,7 @@ html.dash-mode body {
   padding: 0;
   max-width: none;
   min-height: 100vh;
-  background: linear-gradient(rgb(62, 73, 83) 0px, rgb(86, 101, 115) 420px, rgb(97, 114, 130) 100%) fixed;
+  background: rgb(86, 101, 115);
 }
 
 .dash {
