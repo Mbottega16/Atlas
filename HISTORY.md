@@ -17,6 +17,12 @@ at the top, then overwrite the handoff. One entry per session, 5–10 lines:
 
 This repo is public, so private planning notes stay in the owner's vault, not here.
 
+## 2026-12-17 — Owls in the share picture and Pip in the empty states
+*Mac · Claude · commit pending*
+- **Changed:** `public/og-image.png` now shows Atlas and Pip (redrawn from `scripts/og-image.html`, owl art in `scripts/og-owls/`, not deployed). The board's empty states show Pip; a search with no match says "Pip checked. Nothing matches “…”. Know a good one?" and links to the submit form (counted as a submit click). Warning and "May be dead" badges stay plain facts, by decision.
+- **Why:** the owner asked for the owls to connect to the site more. People arrive from the Instagram bio link, so the share picture is the first thing they see.
+- **Verified:** 20 frontend tests pass; build passes; screenshots of the share picture, the no-results and favorites empty states at 1200 px and 390 px, no console errors, a real search still hides the empty state. NOT checked: how Instagram or messaging apps show the new picture; they may keep the old one cached for a while.
+
 ## 2026-12-17 — Atlas and Pip on the public board
 *Mac · Claude · commit pending*
 - **Changed:** the board shows the two owls (Atlas teal, Pip orange) with an Instagram link to @atlas.aidrops in the sidebar and above the footer. The old plain Instagram footer link is replaced by it. Avatars: `frontend/public/owls/{atlas,pip}.png` (160 px, from the approved portraits in the vault's `projects/atlas/assets/owls/`). Links live in `SITE.socials` in `frontend/scripts/site-config.mjs`; add a platform there only once the account exists.

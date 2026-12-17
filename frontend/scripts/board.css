@@ -171,6 +171,9 @@ body.side-closed .side { display: none; }
 .view-title .sep { margin: 0 6px; color: var(--muted); }
 .count { margin: 0; color: var(--muted); font-size: 12.5px; font-variant-numeric: tabular-nums; }
 .empty { margin: 48px auto; max-width: 420px; padding: 0 12px; color: var(--muted); text-align: center; font-size: 15px; }
+.empty-owl { display: block; width: 80px; height: 80px; margin: 0 auto 10px; object-fit: contain; }
+.empty span { display: block; }
+.empty a { display: block; width: fit-content; margin: 8px auto 0; padding: 6px 0; color: var(--accent); font-weight: 600; }
 
 /* Panels flow in columns, so one long panel doesn't leave holes beside it. */
 .grid { columns: 300px; column-gap: 14px; }

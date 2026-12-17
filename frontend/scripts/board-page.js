@@ -272,16 +272,39 @@ function applySearch() {
 
 function showEmpty(shown) {
   let text = "";
-  if (searching && shown === 0) text = "No links match “" + view.q + "”.";
-  else if (!searching && view.kind === "favorites" && !specials.favorites) {
+  let offer = false;
+  if (searching && shown === 0) {
+    text = "Pip checked. Nothing matches “" + view.q + "”. Know a good one?";
+    offer = true;
+  } else if (!searching && view.kind === "favorites" && !specials.favorites) {
     text = "No favorites yet. Tap the star next to any link to keep it here.";
   } else if (!searching && view.kind === "recent" && !specials.recent) {
     text = "Nothing here yet. Links you open from Atlas show up here, newest first.";
   } else if (!searching && (view.kind === "group" || view.kind === "category") && rendered.length === 0) {
     text = "Nothing here yet.";
   }
-  emptyEl.textContent = text;
+  emptyEl.replaceChildren();
   emptyEl.hidden = !text;
+  if (!text) return;
+  const pip = document.createElement("img");
+  pip.className = "empty-owl";
+  pip.src = "owls/pip.png";
+  pip.alt = "";
+  pip.width = 80;
+  pip.height = 80;
+  const msg = document.createElement("span");
+  msg.textContent = text;
+  emptyEl.append(pip, msg);
+  if (offer) {
+    const a = document.createElement("a");
+    a.className = "submit-link";
+    a.href = SUBMIT_URL;
+    a.target = "_blank";
+    a.rel = "noopener noreferrer";
+    a.textContent = "Submit it to Atlas";
+    a.addEventListener("click", () => count("submit-app-click", true));
+    emptyEl.append(a);
+  }
 }
 
 function drawHeading() {

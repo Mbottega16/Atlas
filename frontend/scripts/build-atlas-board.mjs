@@ -128,6 +128,7 @@ if (window.top !== window.self) {
 ${core}
 const GROUPS = ${safeJson(groups)};
 const COUNTING = ${safeJson({ code: SITE.goatcounter, host: new URL(SITE.url).hostname })};
+const SUBMIT_URL = ${safeJson(SITE.submitUrl)};
 ${page}
 })();
 `;
