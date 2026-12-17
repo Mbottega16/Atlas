@@ -253,6 +253,23 @@ body.side-closed .side { display: none; }
 .preview-popup .p-tags { display: flex; flex-wrap: wrap; gap: 4px; }
 .preview-popup .p-tag { padding: 1px 6px; border-radius: 4px; background: var(--surface-2); color: var(--muted); font-size: 11px; }
 
+/* Atlas and Pip: a pair of avatars, a name and the owls' social links. */
+.owls { display: flex; align-items: center; gap: 12px; }
+.owl-pair { display: flex; flex: none; }
+.owl-pair img { display: block; width: 44px; height: 44px; object-fit: contain; }
+.owl-pair img + img { margin-left: -8px; }
+.owl-text { display: flex; flex-direction: column; min-width: 0; font-size: 13px; line-height: 1.35; color: var(--muted); }
+.owl-text strong { color: var(--text); font-size: 14px; }
+.owl-links { display: flex; flex-direction: column; margin-top: 2px; }
+.owl-links a { color: var(--accent); text-decoration: none; padding: 2px 0; overflow-wrap: anywhere; }
+.owl-links a:hover { text-decoration: underline; }
+.owls-side { margin: 18px 0 0; padding: 12px 10px; border-top: 1px solid var(--line); }
+.owls-foot { margin: 0 0 16px; }
+.owls-foot .owl-pair img { width: 64px; height: 64px; }
+.owls-foot .owl-pair img + img { margin-left: -10px; }
+.owls-foot .owl-text { font-size: 13.5px; }
+.owls-foot .owl-links { flex-direction: row; flex-wrap: wrap; gap: 0 18px; }
+
 /* Footer under the board, and the privacy page. */
 .foot { margin: 28px 2px 0; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13.5px; }
 .foot p { margin: 0 0 8px; }
@@ -277,6 +294,7 @@ body.side-closed .side { display: none; }
   .panel-toggle { min-height: 44px; }
   .panel-head .clear { height: 44px; }
   .foot a, .doc .back { padding: 12px 0; }
+  .owl-links a { padding: 10px 0; }
 }
 @media (max-width: 899px) {
   .top { padding: 8px 12px; }

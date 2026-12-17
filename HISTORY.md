@@ -17,6 +17,12 @@ at the top, then overwrite the handoff. One entry per session, 5–10 lines:
 
 This repo is public, so private planning notes stay in the owner's vault, not here.
 
+## 2026-12-17 — Atlas and Pip on the public board
+*Mac · Claude · commit pending*
+- **Changed:** the board shows the two owls (Atlas teal, Pip orange) with an Instagram link to @atlas.aidrops in the sidebar and above the footer. The old plain Instagram footer link is replaced by it. Avatars: `frontend/public/owls/{atlas,pip}.png` (160 px, from the approved portraits in the vault's `projects/atlas/assets/owls/`). Links live in `SITE.socials` in `frontend/scripts/site-config.mjs`; add a platform there only once the account exists.
+- **Why:** the owner asked for Atlas and Pip on the site with links to the social accounts. Instagram is the only account on record; no TikTok, YouTube or newsletter URL exists yet.
+- **Verified:** 20 frontend tests pass; `npm run build` passes; screenshots at 1400 px (dark and light) and 390 px (drawer and footer) show the block, both images load, no console errors. NOT checked: the live site after deploy, or whether the @atlas.aidrops appeal is settled (the link is the one already on the site).
+
 ## 2026-11-30 — Have I Been Pwned gets a full checked profile
 *Mac · Claude*
 - **Changed:** entry for haveibeenpwned.com: fuller description and use case, a `passwords` tag, and a profile (cost, price note, access, best for, limits, check date). `board.html` rebuilt.

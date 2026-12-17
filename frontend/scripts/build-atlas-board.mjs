@@ -173,6 +173,19 @@ const share = `<meta name="description" content="${summary}">
 const outLink = (href, text, extra = "") =>
   `<a ${extra}href="${href}" target="_blank" rel="noopener noreferrer">${text}</a>`;
 
+// Atlas and Pip, with the owls' social links. One block, shown in the sidebar and above the footer.
+const owlBlock = (cls) => `<section class="owls ${cls}" aria-label="Atlas and Pip">
+  <div class="owl-pair" aria-hidden="true">
+    <img src="owls/atlas.png" alt="" width="160" height="160" loading="lazy" decoding="async">
+    <img src="owls/pip.png" alt="" width="160" height="160" loading="lazy" decoding="async">
+  </div>
+  <div class="owl-text">
+    <strong>Atlas &amp; Pip</strong>
+    <span>App reviews from two owls</span>
+    <span class="owl-links">${SITE.socials.map((s) => outLink(s.url, `${s.name} ${s.handle}`)).join("\n    ")}</span>
+  </div>
+</section>`;
+
 const html = `<!doctype html>
 <html lang="en">
 <head>
@@ -215,6 +228,7 @@ ${share}
       </button>
     </div>
     <ul id="side-list"></ul>
+    ${owlBlock("owls-side")}
     <a class="side-home" href="./">← Return to Atlas home</a>
     ${outLink(SITE.submitUrl, "Submit your app", 'class="side-home submit-link" ')}
     <a class="side-home" href="privacy.html">Privacy</a>
@@ -229,10 +243,10 @@ ${share}
     <p id="empty" class="empty" hidden></p>
     <noscript><p class="empty">The board needs JavaScript to show its links.</p></noscript>
     <footer class="foot">
+      ${owlBlock("owls-foot")}
       <p>Built an app? ${outLink(SITE.submitUrl, "Submit it to Atlas", 'class="submit-link" ')}. Listing is free.</p>
       <p class="foot-links">
         <a href="privacy.html">Privacy</a>
-        ${outLink(SITE.instagramUrl, "@atlas.aidrops on Instagram")}
         ${outLink(SITE.reportUrl, "Report a broken link on GitHub")}
       </p>
     </footer>
