@@ -1,7 +1,7 @@
 # Campaign voice lines
 
-Voices: Atlas = ElevenLabs "Callum" (`N2lVS1w4EtoT3dr4eOWO`). Pip = "Liam" (`TX3LPaxmHKxFdv7VOQHJ`).
-Both retire on 2026-12-31. Generate on a paid plan only. One MP3 file per line.
+Voices: not chosen. Test free models first (Kokoro, Chatterbox).
+Atlas and Pip each need their own voice. One audio file per line.
 Status: not generated.
 
 | File | Owl | Line |
