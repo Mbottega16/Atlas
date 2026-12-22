@@ -1,0 +1,30 @@
+{
+  "note": "Spoken text: the same words as script.md. Stand-in voices: Atlas = am_fenrir, Pip = am_puck (Kokoro, local, free).",
+  "voices": {
+    "narrator": {
+      "voice": "am_fenrir",
+      "speed": 0.98
+    },
+    "sidekick": {
+      "voice": "am_puck",
+      "speed": 1.06
+    }
+  },
+  "tail": 1.0,
+  "pause": {
+    "02-hear-narrator": 0.1,
+    "04-pip-narrator": 0.3,
+    "06-first-narrator": 0.5,
+    "07-oh-sidekick": 0.35
+  },
+  "segments": {
+    "01-made-sidekick": "Atlas! I made an unbreakable password.",
+    "02-hear-narrator": "Let's hear it.",
+    "03-word-sidekick": "Password. One, two, three.",
+    "04-pip-narrator": "Pip.",
+    "05-capital-sidekick": "With a capital P!",
+    "06-first-narrator": "That's the first one they try.",
+    "07-oh-sidekick": "Oh.",
+    "08-four-sidekick": "What about password one two four?"
+  }
+}

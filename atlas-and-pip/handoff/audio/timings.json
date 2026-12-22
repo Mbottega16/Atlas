@@ -1,0 +1,49 @@
+{
+ "durs_raw": {
+  "01-hook-narrator": 5.340604,
+  "02-hook-sidekick": 1.578958,
+  "03-what-narrator": 10.866958,
+  "04-best1-narrator": 9.241563,
+  "05-best-sidekick": 2.089813,
+  "06-best23-narrator": 13.885542,
+  "07-who-narrator": 16.764813,
+  "08-verdict-narrator": 13.653333
+ },
+ "tempo": 1.15,
+ "raw_total": 74.577,
+ "final": {
+  "01-hook-narrator": {
+   "start": 0.0,
+   "dur": 4.644
+  },
+  "02-hook-sidekick": {
+   "start": 4.787,
+   "dur": 1.373
+  },
+  "03-what-narrator": {
+   "start": 6.304,
+   "dur": 9.45
+  },
+  "04-best1-narrator": {
+   "start": 15.897,
+   "dur": 8.036
+  },
+  "05-best-sidekick": {
+   "start": 24.077,
+   "dur": 1.817
+  },
+  "06-best23-narrator": {
+   "start": 26.037,
+   "dur": 12.074
+  },
+  "07-who-narrator": {
+   "start": 38.255,
+   "dur": 14.578
+  },
+  "08-verdict-narrator": {
+   "start": 52.977,
+   "dur": 11.872
+  }
+ },
+ "total": 64.849
+}

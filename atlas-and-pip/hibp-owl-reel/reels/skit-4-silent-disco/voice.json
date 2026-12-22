@@ -1,0 +1,29 @@
+{
+  "note": "Spoken text: the same words as script.md. Stand-in voices: Atlas = am_fenrir, Pip = am_puck (Kokoro, local, free).",
+  "voices": {
+    "narrator": {
+      "voice": "am_fenrir",
+      "speed": 0.98
+    },
+    "sidekick": {
+      "voice": "am_puck",
+      "speed": 1.06
+    }
+  },
+  "tail": 1.2,
+  "pause": {
+    "01-listening-narrator": 0.15,
+    "04-headphones-sidekick": 0.25,
+    "05-fine-narrator": 1.6,
+    "07-no-narrator": 1.0
+  },
+  "segments": {
+    "01-listening-narrator": "Pip, what are you listening to?",
+    "02-what-sidekick": "What?",
+    "03-listening-narrator": "What are you listening to?",
+    "04-headphones-sidekick": "I can't hear you, I've got headphones on!",
+    "05-fine-narrator": "It is pretty catchy.",
+    "06-dancing-sidekick": "Atlas, are you dancing?",
+    "07-no-narrator": "No."
+  }
+}

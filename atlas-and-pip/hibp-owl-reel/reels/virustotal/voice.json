@@ -1,0 +1,14 @@
+{
+  "note": "Spoken text. Same words as script.md; spellings adjusted only so the stand-in voice says them correctly.",
+  "voices": { "narrator": { "voice": "am_fenrir", "speed": 0.98 }, "sidekick": { "voice": "am_puck", "speed": 1.06 } },
+  "segments": {
+    "01-hook-narrator": "Got a sketchy link? Paste it into this site first, and over seventy security scanners check it for you.",
+    "02-hook-sidekick": "Wait, seventy?!",
+    "03-what-narrator": "It's Virus Total. Over seventy antivirus engines and website blocklists, all lined up in one report.",
+    "04-best1-narrator": "One: paste a link, and you see which scanners flag it, without ever opening the page yourself.",
+    "05-best-sidekick": "Okay, but what about attachments?",
+    "06-best23-narrator": "Two: upload a file, and the scanners check that too. Three: search a domain, an I.P. address, or a file's fingerprint, and read what's already known.",
+    "07-who-narrator": "For anyone who gets weird links, so, everyone. It's free for non-commercial use; businesses pay for private scanning. The catch: uploads aren't private. They can be shared with security partners and paying customers. So never upload personal files, or paste private links. And a clean result is not a guarantee.",
+    "08-verdict-narrator": "Virus Total, eight out of ten. One quick check, and you get a second opinion before you click. It's in Atlas, link in bio. Built an app? Submit yours, same link."
+  }
+}

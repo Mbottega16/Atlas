@@ -1,0 +1,27 @@
+{
+  "note": "Spoken text: the same words as script.md. Stand-in voices: Atlas = am_fenrir, Pip = am_puck (Kokoro, local, free).",
+  "voices": {
+    "narrator": {
+      "voice": "am_fenrir",
+      "speed": 0.98
+    },
+    "sidekick": {
+      "voice": "am_puck",
+      "speed": 1.06
+    }
+  },
+  "tail": 1.0,
+  "pause": {
+    "05-yes-sidekick": 0.35,
+    "06-groan-narrator": 0.25
+  },
+  "segments": {
+    "01-knock-sidekick": "Knock knock.",
+    "02-there-narrator": "Who's there?",
+    "03-owls-sidekick": "Owls.",
+    "04-who-narrator": "Owls who?",
+    "05-yes-sidekick": "Yes, they do!",
+    "06-groan-narrator": "I walked right into that one.",
+    "07-hoot-sidekick": "Hoo hoo hoo!"
+  }
+}

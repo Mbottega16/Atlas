@@ -1,0 +1,14 @@
+{
+  "note": "Spoken text: the same words as script.md. Stand-in voices: Atlas = am_fenrir, Pip = am_puck (Kokoro, local, free).",
+  "voices": { "narrator": { "voice": "am_fenrir", "speed": 0.98 }, "sidekick": { "voice": "am_puck", "speed": 1.06 } },
+  "segments": {
+    "01-hook-narrator": "Still using the same password everywhere? This free app remembers all of them, so you don't have to.",
+    "02-hook-sidekick": "Wait, Atlas, all of them?!",
+    "03-what-narrator": "Yep, Pip. It's Bitwarden, an open-source password manager. Unlimited passwords on unlimited devices, even on the free plan.",
+    "04-best1-narrator": "One: it fills in your logins right in your browser, so every site can have its own password.",
+    "05-best-sidekick": "Okay, but who comes up with all those passwords?",
+    "06-best23-narrator": "Two: a built-in generator makes long, random ones in one click. Three: your vault is encrypted, so not even Bitwarden can read it.",
+    "07-who-narrator": "For anyone with more than one login, so, everyone. Premium is under twenty dollars a year, for extras like file attachments. The catch: forget your master password, and Bitwarden can't reset it for you.",
+    "08-verdict-narrator": "Bitwarden, nine out of ten. One strong password to remember, instead of fifty weak ones. It's in Atlas, link in bio. Built an app? Submit yours, same link."
+  }
+}

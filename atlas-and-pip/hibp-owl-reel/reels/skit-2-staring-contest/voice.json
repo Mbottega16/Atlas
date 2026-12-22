@@ -1,0 +1,30 @@
+{
+  "note": "Spoken text: the same words as script.md. Stand-in voices: Atlas = am_fenrir, Pip = am_puck (Kokoro, local, free).",
+  "voices": {
+    "narrator": {
+      "voice": "am_fenrir",
+      "speed": 0.98
+    },
+    "sidekick": {
+      "voice": "am_puck",
+      "speed": 1.06
+    }
+  },
+  "tail": 1.0,
+  "pause": {
+    "02-on-sidekick": 1.7,
+    "03-night-sidekick": 0.2,
+    "04-owl-narrator": 0.5,
+    "07-both-sidekick": 0.4
+  },
+  "segments": {
+    "01-rules-narrator": "Staring contest. First one to blink loses.",
+    "02-on-sidekick": "You're on.",
+    "03-night-sidekick": "I could do this all night.",
+    "04-owl-narrator": "So could I. I'm an owl.",
+    "05-blinked-sidekick": "You blinked!",
+    "06-wink-narrator": "That was a wink.",
+    "07-both-sidekick": "With both eyes?!",
+    "08-three-narrator": "Best of three?"
+  }
+}

@@ -1,0 +1,31 @@
+// A short Atlas & Pip knock-knock skit, built to test softer character motion.
+export default {
+  set: 'den',
+  theme: { accent: '#e8b85c', hot: '#db6652', good: '#70b98a', paper: '#f6e9cf' },
+  images: {},
+  marks: { atlas: { x: -3.8, z: 0, yaw: 0.12, s: 1 }, side: { x: 3.8, z: 0.35, yaw: -0.12, s: 0.82 } },
+  camera: 'dynamic',
+  captionStyle: 'display',
+  lines: [
+    [0, 'side', 'Knock knock.'],
+    [1, 'atlas', "Who's there?"],
+    [2, 'side', 'Owls.'],
+    [3, 'atlas', 'Owls who?'],
+    [4, 'side', 'Yes, they do!'],
+    [5, 'atlas', 'I walked right into that one.'],
+    [6, 'side', 'Hoo hoo hoo!'],
+  ],
+  beats: [
+    [{ seg: 1 }, 'deadpan', 'knock', '01 Pip knocks', 'two'],
+    [{ seg: 2 }, 'toSide', 'curious', '02 Atlas asks Pip', 'mcu:atlas'],
+    [{ seg: 3 }, 'deadpan', 'proud', '03 Pip delivers the setup', 'mcu:side'],
+    [{ seg: 4 }, 'think', 'curious', '04 Atlas pauses to think', 'mcu:atlas'],
+    [{ seg: 5 }, 'knocked', 'gleeful', '05 the punchline lands', 'two'],
+    [{ seg: 6 }, 'facewing', 'gleeful', '06 Atlas walks into it', 'close:atlas'],
+    [{ seg: 7 }, 'deadpan', 'laugh', '07 Pip laughs', 'mcu:side'],
+  ],
+  buzz: [],
+  sparkle: 'Yes',
+  motion: [['Knock', 'side', 1], ["Who's", 'atlas', 2], ['Owls.', 'side', 3], ['Owls who?', 'atlas', 4], ['Yes', 'side', 5], ['walked', 'atlas', 6], ['Hoo', 'side', 7]],
+  overlay: [],
+};

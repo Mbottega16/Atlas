@@ -1,0 +1,38 @@
+{
+ "tempo": 1.0,
+ "final": {
+  "01-hook-narrator": {
+   "start": 0.0,
+   "dur": 5.632
+  },
+  "02-hook-sidekick": {
+   "start": 5.775,
+   "dur": 1.323
+  },
+  "03-what-narrator": {
+   "start": 7.241,
+   "dur": 8.555
+  },
+  "04-best1-narrator": {
+   "start": 15.938,
+   "dur": 5.269
+  },
+  "05-best-sidekick": {
+   "start": 21.351,
+   "dur": 2.517
+  },
+  "06-best23-narrator": {
+   "start": 24.011,
+   "dur": 8.448
+  },
+  "07-who-narrator": {
+   "start": 32.602,
+   "dur": 12.672
+  },
+  "08-verdict-narrator": {
+   "start": 45.417,
+   "dur": 10.667
+  }
+ },
+ "total": 56.684
+}
