@@ -55,3 +55,4 @@ Prompt to paste: "Read the Atlas Instagram task list and do the Mac session task
 - [ ] Download the three videos from the `atlas-owl-reels` release. (Claude)
 - [ ] Delete the `atlas-owl-reels` repo after the videos are saved. (Michael)
 - [ ] Key terms: get the XUC clip link from Michael. List each coding term he says, with a plain definition. Then propose where each one fits our projects. (Claude, Michael sends the link)
+- [ ] Local voices: check that Kokoro still runs on the Mac, and set it up if not. List every current voice. Lock one voice and its settings per owl. (Claude, Michael picks)
