@@ -43,3 +43,14 @@
 - [x] Owner chose this public repo (Dec 21).
 - [x] Merge `atlas-owl-reels` into `atlas-and-pip/`.
 - [ ] Save the three videos from the atlas-owl-reels release, then delete that repo. (Michael)
+
+## Mac session
+Prompt to paste: "Read the Atlas Instagram task list and do the Mac session tasks. Ask me before you post, buy or delete anything."
+
+- [ ] Generate the campaign voice lines (see the voice lines file) before Dec 31, if not done yet. Save them outside the public repo until Michael approves publishing. (Claude, Michael signs in)
+- [ ] Copy any reel voice audio made after Nov 29 to a private backup. It is not on GitHub. (Claude)
+- [ ] Find the approved Tripo models of Atlas and Pip and push them to private `my-brain`. (Claude)
+- [ ] Start the Blender MCP server (in Blender: `N`, "MCP for Blender", "Start MCP Server"), then test the connection. (Michael clicks, Claude tests)
+- [ ] Check the new models against the Dec 14 spec, rig them, and render a test clip. (Claude)
+- [ ] Download the three videos from the `atlas-owl-reels` release. (Claude)
+- [ ] Delete the `atlas-owl-reels` repo after the videos are saved. (Michael)
